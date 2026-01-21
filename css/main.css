@@ -1,0 +1,315 @@
+@font-face {
+  font-display: swap;
+  font-family: 'Poppins';
+  font-style: normal;
+  font-weight: 400;
+  src: url('../fonts/poppins-v24-latin-regular.woff2') format('woff2'); 
+}
+@font-face {
+  font-display: swap;
+  font-family: 'Poppins';
+  font-style: normal;
+  font-weight: 500;
+  src: url('../fonts/poppins-v24-latin-500.woff2') format('woff2');
+}
+@font-face {
+  font-display: swap; 
+  font-family: 'Poppins';
+  font-style: normal;
+  font-weight: 600;
+  src: url('../fonts/poppins-v24-latin-600.woff2') format('woff2');
+}
+@font-face {
+  font-display: swap;
+  font-family: 'Poppins';
+  font-style: normal;
+  font-weight: 700;
+  src: url('../fonts/poppins-v24-latin-700.woff2') format('woff2');
+}
+
+*{
+  font-family: "Poppins" sans-serif;
+  text-decoration: none;
+  margin: 0;
+  padding: 0;
+  list-style: none;
+}
+
+
+.contenier{
+  width: 1150px;
+  margin: 0 auto;
+}
+
+/*header start*/
+.site-header{
+  box-shadow: 0px 4px 20px 0px #0000001A;
+}
+
+
+
+.header-img-link{
+  display: inline-block;
+  vertical-align: middle;
+  text-align: center;
+  margin-right: 325px;
+}
+
+.header-navbar{
+  text-align: center;
+  display: inline-block;
+  vertical-align: middle;
+}
+.nav-link{
+  padding: 16px;
+  font-weight: 400;
+  font-size: 15px;
+  line-height: 24px;
+  letter-spacing: 0%;
+  text-decoration: none;
+  color:#000000;
+  display: inline-block;
+}
+.header-phone{
+  font-weight: 700;
+  font-size: 15px;
+  line-height: 24px;
+  letter-spacing: 0%;
+  color: #FFFFFF;
+  background-color: #00BAFC;
+  border-radius: 5px;
+  border: none;
+  padding: 8px 16px;
+}
+/*header finish*/
+
+/*hero start*/
+.hero-section {
+  text-align: middle;
+}
+.hero-wrapper {
+  display: inline-block;
+  width: 470px;
+  padding-right: 172px;
+  padding-top: 97px;
+}
+.hero-title {
+  color: #000000;
+  font-weight: 700;
+  font-size: 30px;
+  line-height: 130%;
+  letter-spacing: 0%;
+  padding-bottom: 16px;
+}
+.hero-content {
+  font-weight: 400;
+  font-size: 16px;
+  line-height: 24px;
+  letter-spacing: 0%;
+  color: #000000;
+  padding-bottom: 16px;
+}
+.hero-btn {
+  display: inline-block;
+  font-weight: 700;
+  font-size: 16px;
+  line-height: 24px;
+  letter-spacing: 0%;
+  color: #FFFFFF;
+  background-color: #00BAFC;
+  border-radius: 5px;
+  border: none;
+  padding-bottom: 17px;
+  text-align: center;
+  padding: 8px 16px;
+}
+.hero-img {
+  padding-top: 80px;
+  display: inline-block;
+  border-radius: 5px;
+}
+/* hero finished*/
+
+/*Xizmatlar start*/
+.Xizmatlar-wrapper {
+  text-align: center;
+}
+
+.Xizmatlar-title {
+  padding-top: 60px;
+  font-weight: 700;
+  font-size: 24px;
+  line-height: 130%;
+  letter-spacing: 0%;
+  padding-bottom: 16px;
+  color: #000000;
+}
+
+.Xizmatlar-content {
+  color: #000000;
+  font-weight: 400;
+  font-size: 16px;
+  line-height: 24px;
+  letter-spacing: 0%;
+  text-align: center;
+  display: inline-block;
+}
+
+.Xizmatlar-part {
+  box-shadow: 0px 8px 8px 0px #0000001A;
+  padding-top: 24px;
+  width: 320px;
+  text-align: center;
+  display: inline-block;
+  margin-right: 50px;
+  padding-bottom: 48px;
+}
+.Xizmatlar-img1 {
+  padding-top: 16px;
+}
+.Xizmatlar-title1 {
+  padding-top: 16px;
+  font-weight: 700;
+  font-size: 20px;
+  line-height: 130%;
+  letter-spacing: 0%;
+  text-align: center;
+  color: #000000;
+}
+.Xizmatlar-subtitle {
+  color: #000000;
+  padding-top: 16px;
+  font-weight: 400;
+  font-size: 16px;
+  line-height: 24px;
+  letter-spacing: 0%;
+  text-align: center;
+}
+
+.Xizmatlar-list1{
+  text-align: center;
+  
+}
+
+.Xizmatlar-part1{
+  display: inline-block;
+  margin-top: 48px;
+  margin-right: 70px;
+  box-shadow: 0px 8px 8px 0px #0000001A;
+  padding-top: 24px;
+  width: 320px;
+  height: 260px;
+  text-align: center;
+  padding-bottom: 48px;
+}
+
+.Xizmatlar-list-btn{
+  text-align: center;
+}
+
+.Xizmatlar-btn1{
+  font-weight: 700;
+  font-size: 16px;
+  line-height: 24px;
+  letter-spacing: 0%;
+  color: #FFFFFF;
+  background-color: #00BAFC;
+  border-radius: 5px;
+  width: 167px;
+  height: 40px;
+  border: none;
+  text-align: center;
+  display: inline-block;
+  margin-top: 40px;
+  margin: 56px;
+}
+
+.Xizmatlar-btn2{
+  margin-top: 40px;
+  display: inline-block;
+  font-weight: 700;
+  font-size: 16px;
+  line-height: 24px;
+  letter-spacing: 0%;
+  color: #00BAFC;
+  background-color: transparent;
+  border-radius: 5px;
+  width: 192;
+  height: 24;
+  border: none;
+  text-align: center;
+  margin-bottom: 56px;
+}
+
+/*Xizmatlar finish*/
+
+
+/*work start*/
+.work-section {
+  padding: 56px 0;
+}
+
+.work-top-section-wrapper {
+  width: 719;
+  margin-bottom: 16px;
+  text-align: center;
+  margin: 0 auto;
+}
+
+.work-top-section-wrapper>h2{
+  font-weight: 700;
+  font-size: 24px;
+  line-height: 130%;
+  letter-spacing: 0%;
+  text-align: center;
+  
+}
+
+.work-list {
+  margin-top: 24px;
+}
+
+.work-item {
+  display: flex;
+  gap: 24px;
+  text-align: center;
+}
+
+.work-item >h3{
+  font-weight: 700;
+  font-size: 20px;
+  line-height: 130%;
+  letter-spacing: 0%;
+  text-align: center;
+  color: #000000;
+  margin: 0;
+  padding: 0;
+}
+.work-item > p{
+  font-weight: 400;
+  font-size: 16px;
+  line-height: 24px;
+  letter-spacing: 0%;
+  color: #000000;
+}
+
+.project , .adverb , .invite, .friendly{
+  margin-bottom: 48px;
+}
+
+.work-btn-list{
+  text-align: center;
+}
+
+.work-btn{
+  font-weight: 700;
+  font-size: 16px;
+  line-height: 24px;
+  letter-spacing: 0%;
+  color: #FFFFFF;
+  padding: 8px 16px;
+  background-color: #00BAFC;
+  border-radius: 5px;
+  border: none;
+  margin: 40px;
+}
